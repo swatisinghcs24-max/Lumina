@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[LUMINA] - DEEP SPACE FACTS</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Courier New', monospace;
+            background-color: #000;
+            color: #fff;
+            line-height: 1.4;
+        }
+
+        /* Header */
+        .header {
+            padding: 24px;
+            border-bottom: 4px solid #fff;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 32px;
+            font-weight: bold;
+            letter-spacing: 0.1em;
+            margin-bottom: 16px;
+        }
+
+        .tagline {
+            font-size: 16px;
+            letter-spacing: 0.05em;
+            opacity: 0.8;
+        }
+
+        /* Navigation */
+        .nav {
+            padding: 20px 24px;
+            border-bottom: 4px solid #fff;
+            text-align: center;
+        }
+
+        .nav-link {
+            color: #fff;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+            letter-spacing: 0.05em;
+            padding: 8px 16px;
+            border: 2px solid #fff;
+            margin: 0 8px;
+            display: inline-block;
+            transition: all 0.2s;
+        }
+
+        .nav-link:hover {
+            background-color: #fff;
+            color: #000;
+        }
+
+        /* Main Content */
+        .main-content {
+            padding: 40px 24px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 4px solid #fff;
+        }
+
+        .section-title {
+            font-size: 48px;
+            font-weight: bold;
+            margin-bottom: 16px;
+            letter-spacing: 0.1em;
+        }
+
+        .section-subtitle {
+            font-size: 18px;
+            opacity: 0.8;
+            letter-spacing: 0.05em;
+        }
+
+        /* Facts Grid */
+        .facts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .fact-card {
+            border: 2px solid #fff;
+            padding: 20px;
+            transition: all 0.2s;
+        }
+
+        .fact-card:hover {
+            border-color: #fff;
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+
+        .fact-number {
+            font-size: 14px;
+            font-weight: bold;
+            opacity: 0.6;
+            margin-bottom: 8px;
+            letter-spacing: 0.05em;
+        }
+
+        .fact-text {
+            font-size: 16px;
+            line-height: 1.5;
+            letter-spacing: 0.02em;
+        }
+
+        /* Footer */
+        .footer {
+            border-top: 4px solid #fff;
+            padding: 40px 24px;
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        .footer-text {
+            font-size: 14px;
+            opacity: 0.8;
+            letter-spacing: 0.05em;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .section-title {
+                font-size: 36px;
+            }
+            
+            .facts-grid {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+            
+            .nav-link {
+                display: block;
+                margin: 8px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+            <a href="index.html" style="color: #fff; text-decoration: none; font-size: 20px; font-weight: bold; letter-spacing: 0.1em;">[LUMINA]</a>
+            <div>
+                <a href="facts.html" class="nav-link">SPACE FACTS</a>
+                <a href="#" class="nav-link">QUIZ ZONE</a>
+                <a href="index.html" class="nav-link">EXPLORE</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="section-header">
+            <h1 class="section-title">DEEP SPACE</h1>
+            <p class="section-subtitle">> CLASSIFIED INTELLIGENCE ON THE COSMIC WILDERNESS</p>
+        </div>
+
+        <div class="facts-grid">
+            <!-- Adding 50 deep space facts -->
+            <div class="fact-card">
+                <div class="fact-number">[FACT 001]</div>
+                <div class="fact-text">The observable universe contains an estimated 2 trillion galaxies.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 002]</div>
+                <div class="fact-text">Light from the most distant galaxies has traveled over 13 billion years to reach us.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 003]</div>
+                <div class="fact-text">Black holes can have masses billions of times greater than our Sun.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 004]</div>
+                <div class="fact-text">Neutron stars are so dense that a teaspoon would weigh 6 billion tons on Earth.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 005]</div>
+                <div class="fact-text">The cosmic microwave background radiation is the afterglow of the Big Bang.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 006]</div>
+                <div class="fact-text">Dark matter makes up about 27% of the universe but cannot be directly observed.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 007]</div>
+                <div class="fact-text">Dark energy is causing the universe's expansion to accelerate.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 008]</div>
+                <div class="fact-text">Quasars are the brightest objects in the universe, powered by supermassive black holes.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 009]</div>
+                <div class="fact-text">The nearest star to Earth, Proxima Centauri, is 4.24 light-years away.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 010]</div>
+                <div class="fact-text">Gamma-ray bursts are the most energetic explosions in the universe.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 011]</div>
+                <div class="fact-text">The universe is approximately 13.8 billion years old.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 012]</div>
+                <div class="fact-text">Pulsars are rotating neutron stars that emit beams of radiation.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 013]</div>
+                <div class="fact-text">The Great Attractor is pulling our galaxy and thousands of others toward it.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 014]</div>
+                <div class="fact-text">Magnetars have magnetic fields a trillion times stronger than Earth's.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 015]</div>
+                <div class="fact-text">The cosmic web is the largest structure in the universe, connecting galaxy clusters.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 016]</div>
+                <div class="fact-text">Brown dwarfs are failed stars that never achieved nuclear fusion.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 017]</div>
+                <div class="fact-text">The Boötes Void is a region of space containing almost no galaxies, spanning 330 million light-years.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 018]</div>
+                <div class="fact-text">White dwarfs are the final stage of evolution for stars like our Sun.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 019]</div>
+                <div class="fact-text">The observable universe has a diameter of about 93 billion light-years.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 020]</div>
+                <div class="fact-text">Fast radio bursts are mysterious signals that last only milliseconds but release enormous energy.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 021]</div>
+                <div class="fact-text">The Hubble constant measures the rate of universe expansion at 70 km/s per megaparsec.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 022]</div>
+                <div class="fact-text">Rogue planets drift through space without orbiting any star.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 023]</div>
+                <div class="fact-text">The Local Group contains over 80 galaxies including the Milky Way and Andromeda.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 024]</div>
+                <div class="fact-text">Supernovae can briefly outshine entire galaxies containing billions of stars.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 025]</div>
+                <div class="fact-text">The cosmic horizon is the maximum distance from which light has had time to reach us.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 026]</div>
+                <div class="fact-text">Gravitational waves are ripples in spacetime caused by accelerating massive objects.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 027]</div>
+                <div class="fact-text">The coldest place in the universe is the Boomerang Nebula at -272°C.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 028]</div>
+                <div class="fact-text">Exoplanets are planets that orbit stars outside our solar system.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 029]</div>
+                <div class="fact-text">The Fermi Paradox questions why we haven't encountered extraterrestrial intelligence.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 030]</div>
+                <div class="fact-text">Cosmic rays are high-energy particles that constantly bombard Earth from space.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 031]</div>
+                <div class="fact-text">The multiverse theory suggests our universe may be one of infinitely many.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 032]</div>
+                <div class="fact-text">Primordial black holes may have formed in the early universe from density fluctuations.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 033]</div>
+                <div class="fact-text">The Drake Equation estimates the number of communicating civilizations in our galaxy.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 034]</div>
+                <div class="fact-text">Vacuum decay could theoretically destroy the universe in an instant.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 035]</div>
+                <div class="fact-text">The Big Rip is a hypothetical scenario where dark energy tears apart all matter.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 036]</div>
+                <div class="fact-text">Wormholes are theoretical tunnels through spacetime connecting distant regions.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 037]</div>
+                <div class="fact-text">The anthropic principle suggests the universe's properties allow for the existence of life.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 038]</div>
+                <div class="fact-text">Hawking radiation causes black holes to slowly evaporate over time.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 039]</div>
+                <div class="fact-text">The information paradox questions what happens to information that falls into black holes.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 040]</div>
+                <div class="fact-text">Cosmic inflation explains why the universe appears flat and uniform.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 041]</div>
+                <div class="fact-text">The holographic principle suggests all information in a volume can be encoded on its boundary.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 042]</div>
+                <div class="fact-text">String theory proposes that fundamental particles are one-dimensional vibrating strings.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 043]</div>
+                <div class="fact-text">The fine-tuned universe suggests physical constants are precisely set for life.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 044]</div>
+                <div class="fact-text">Quantum entanglement allows particles to be instantly connected across vast distances.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 045]</div>
+                <div class="fact-text">The heat death of the universe is when all energy reaches maximum entropy.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 046]</div>
+                <div class="fact-text">Alcubierre drives could theoretically enable faster-than-light travel.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 047]</div>
+                <div class="fact-text">The simulation hypothesis suggests our reality might be an artificial simulation.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 048]</div>
+                <div class="fact-text">Parallel universes may exist where every quantum possibility is realized.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 049]</div>
+                <div class="fact-text">The ultimate fate of the universe depends on the balance of dark energy and matter.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 050]</div>
+                <div class="fact-text">Time dilation near massive objects means time passes slower in strong gravitational fields.</div>
+            </div>
+        </div>
+    </main>
+
+
+</body>
+</html>

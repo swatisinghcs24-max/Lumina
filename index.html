@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUMINA - Space. Facts. Quiz.</title>
+    <style>
+        /* Reset and base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Courier New', monospace;
+            background-color: #000;
+            color: #fff;
+            line-height: 1.4;
+        }
+
+        /* Utility classes */
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .flex {
+            display: flex;
+        }
+
+        .grid {
+            display: grid;
+        }
+
+        .grid-cols-1 {
+            grid-template-columns: repeat(1, 1fr);
+        }
+
+        .grid-cols-2 {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .grid-cols-3 {
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+        .gap-4 {
+            gap: 16px;
+        }
+
+        .gap-8 {
+            gap: 32px;
+        }
+
+        .gap-12 {
+            gap: 48px;
+        }
+
+        .items-center {
+            align-items: center;
+        }
+
+        .justify-between {
+            justify-content: space-between;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .font-bold {
+            font-weight: bold;
+        }
+
+        .font-black {
+            font-weight: 900;
+        }
+
+        .tracking-wider {
+            letter-spacing: 0.05em;
+        }
+
+        .tracking-tighter {
+            letter-spacing: -0.05em;
+        }
+
+        .leading-none {
+            line-height: 1;
+        }
+
+        .leading-relaxed {
+            line-height: 1.625;
+        }
+
+        .transition-colors {
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        /* Header */
+        .header {
+            border-bottom: 4px solid #fff;
+            padding: 24px;
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 0.05em;
+        }
+
+        .nav-links {
+            display: none;
+            gap: 32px;
+            font-size: 18px;
+        }
+
+        .nav-link {
+            color: #fff;
+            text-decoration: none;
+            padding: 4px 12px;
+            transition: background-color 0.1s, color 0.1s;
+        }
+
+        .nav-link:hover {
+            background-color: #fff;
+            color: #000;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 80px 24px;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 48px;
+            align-items: center;
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .hero-title {
+            font-size: 96px;
+            font-weight: 900;
+            line-height: 1;
+            margin-bottom: 32px;
+            letter-spacing: -0.05em;
+        }
+
+        .hero-highlight {
+            background-color: #fff;
+            color: #000;
+            padding: 0 8px;
+        }
+
+        .hero-text {
+            font-size: 20px;
+            margin-bottom: 32px;
+            line-height: 1.625;
+        }
+
+        .button-group {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .btn {
+            padding: 24px 32px;
+            font-size: 18px;
+            font-weight: bold;
+            letter-spacing: 0.05em;
+            border: 4px solid #fff;
+            cursor: pointer;
+            transition: background-color 0.2s, color 0.2s;
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background-color: #fff;
+            color: #000;
+        }
+
+        .btn-primary:hover {
+            background-color: #e5e5e5;
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: #fff;
+        }
+
+        .btn-outline:hover {
+            background-color: #fff;
+            color: #000;
+        }
+
+        .hero-image {
+            position: relative;
+            width: 100%;
+            height: 384px;
+            background-color: #fff;
+            border: 8px solid #fff;
+            overflow: hidden;
+        }
+
+        .hero-image-bg {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, #000 0%, #4a4a4a 50%, #000 100%);
+        }
+
+        .hero-image-square1 {
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            width: 64px;
+            height: 64px;
+            background-color: #fff;
+        }
+
+        .hero-image-square2 {
+            position: absolute;
+            bottom: 16px;
+            right: 16px;
+            width: 96px;
+            height: 96px;
+            border: 4px solid #fff;
+            background-color: transparent;
+        }
+
+        .hero-image-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: #fff;
+            font-size: 48px;
+            font-weight: 900;
+        }
+
+        /* Stats Section */
+        .stats {
+            padding: 64px 24px;
+            background-color: #fff;
+            color: #000;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 32px;
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .stat-card {
+            text-align: center;
+            border: 4px solid #000;
+            padding: 32px;
+        }
+
+        .stat-card.featured {
+            background-color: #000;
+            color: #fff;
+        }
+
+        .stat-number {
+            font-size: 96px;
+            font-weight: 900;
+            margin-bottom: 16px;
+        }
+
+        .stat-text {
+            font-size: 20px;
+            font-weight: bold;
+            letter-spacing: 0.05em;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 80px 24px;
+        }
+
+        .services-title {
+            font-size: 112px;
+            font-weight: 900;
+            margin-bottom: 64px;
+            text-align: center;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 32px;
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .service-card {
+            border: 4px solid #fff;
+            padding: 32px;
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        .service-card:hover {
+            background-color: #fff;
+            color: #000;
+        }
+
+        .service-title {
+            font-size: 32px;
+            font-weight: 900;
+            margin-bottom: 16px;
+            letter-spacing: 0.05em;
+        }
+
+        .service-text {
+            font-size: 18px;
+            line-height: 1.625;
+        }
+
+        /* CTA Section */
+        .cta {
+            padding: 80px 24px;
+            background-color: #fff;
+            color: #000;
+        }
+
+        .cta-content {
+            max-width: 768px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .cta-title {
+            font-size: 112px;
+            font-weight: 900;
+            margin-bottom: 32px;
+            line-height: 1;
+        }
+
+        .cta-highlight {
+            background-color: #000;
+            color: #fff;
+            padding: 0 16px;
+        }
+
+        .cta-text {
+            font-size: 20px;
+            margin-bottom: 48px;
+            font-weight: bold;
+        }
+
+        .planets-database {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .planets-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 24px;
+            margin-bottom: 32px;
+        }
+
+        .planet-card {
+            border: 4px solid #000;
+            background-color: #fff;
+            padding: 20px;
+            transition: all 0.2s;
+            cursor: pointer;
+        }
+
+        .planet-card:hover {
+            background-color: #000;
+            color: #fff;
+            transform: scale(1.02);
+        }
+
+        .planet-image {
+            text-align: center;
+            margin-bottom: 16px;
+        }
+
+        .planet-image img {
+            width: 120px;
+            height: 120px;
+            border: 3px solid #000;
+            transition: border-color 0.2s;
+        }
+
+        .planet-card:hover .planet-image img {
+            border-color: #fff;
+        }
+
+        .planet-info h3 {
+            font-size: 20px;
+            font-weight: 900;
+            margin-bottom: 12px;
+            text-align: center;
+            letter-spacing: 0.05em;
+        }
+
+        .planet-stats {
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .stat-line {
+            padding: 4px 0;
+            border-bottom: 1px solid #ccc;
+            font-family: 'Courier New', monospace;
+        }
+
+        .planet-card:hover .stat-line {
+            border-bottom-color: #666;
+        }
+
+        .database-controls {
+            text-align: center;
+            margin-bottom: 24px;
+        }
+
+        .warning-text {
+            text-align: center;
+            font-size: 14px;
+            font-weight: bold;
+            margin-top: 24px;
+        }
+
+        /* Footer */
+        .footer {
+            border-top: 4px solid #fff;
+            padding: 48px 24px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 32px;
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .footer-section h3 {
+            font-size: 24px;
+            font-weight: 900;
+            margin-bottom: 16px;
+            letter-spacing: 0.05em;
+        }
+
+        .footer-section p {
+            font-size: 18px;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .footer-link {
+            color: #fff;
+            text-decoration: none;
+            font-size: 18px;
+            padding: 4px 8px;
+            transition: background-color 0.2s, color 0.2s;
+            display: block;
+        }
+
+        .footer-link:hover {
+            background-color: #fff;
+            color: #000;
+        }
+
+        .footer-bottom {
+            border-top: 4px solid #fff;
+            margin-top: 48px;
+            padding-top: 32px;
+            text-align: center;
+        }
+
+        .footer-bottom p {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        /* Responsive Design */
+        @media (min-width: 640px) {
+            .button-group {
+                flex-direction: row;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .nav-links {
+                display: flex;
+            }
+
+            .hero-title {
+                font-size: 128px;
+            }
+
+            .services-title {
+                font-size: 112px;
+            }
+
+            .cta-title {
+                font-size: 112px;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .hero-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .mission-selector {
+                flex-direction: column;
+            }
+
+            .mission-btn {
+                border-right: none;
+                border-bottom: 4px solid #000;
+            }
+
+            .mission-btn:last-child {
+                border-bottom: none;
+            }
+
+            .planets-grid {
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                gap: 16px;
+            }
+            
+            .planet-image img {
+                width: 100px;
+                height: 100px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">[LUMINA]</div>
+            <div class="nav-links">
+                <a href="facts.html" class="nav-link">SPACE FACTS</a>
+                <a href="#" class="nav-link">QUIZ ZONE</a>
+                <a href="#" class="nav-link">EXPLORE</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-grid">
+            <div>
+                <h1 class="hero-title">
+                    SPACE.<br>
+                    FACTS.<br>
+                    <span class="hero-highlight">QUIZ.</span>
+                </h1>
+                <p class="hero-text">
+                    > DISCOVER THE COSMOS<br>
+                    > TEST YOUR SPACE KNOWLEDGE<br>
+                    > LEARN. EXPLORE. CHALLENGE YOURSELF.
+                </p>
+                <div class="button-group">
+                    <a href="#" class="btn btn-primary">[START QUIZ]</a>
+                    <a href="facts.html" class="btn btn-outline">[EXPLORE FACTS]</a>
+                </div>
+            </div>
+            <div>
+                <div class="hero-image">
+                    <div class="hero-image-bg"></div>
+                    <div class="hero-image-square1"></div>
+                    <div class="hero-image-square2"></div>
+                    <div class="hero-image-text"><video width="680" autoplay loop muted>
+                          <source src="space.mp4" type="video/mp4"></video>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number">1000+</div>
+                <div class="stat-text">SPACE FACTS </div>
+            </div>
+            <div class="stat-card featured">
+                <div class="stat-number">500+</div>
+                <div class="stat-text">QUIZZES </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">∞</div>
+                <div class="stat-text">UNIVERSE TO EXPLORE</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <h2 class="services-title">[KNOWLEDGE ZONES]</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3 class="service-title">[01] SOLAR SYSTEM</h3>
+                    <p class="service-text">
+                        > PLANETS, MOONS, AND ASTEROIDS<br>
+                        > FROM MERCURY TO NEPTUNE<br>
+                        > BRUTAL FACTS ABOUT OUR NEIGHBORHOOD
+                    </p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-title">[02] DEEP SPACE</h3>
+                    <p class="service-text">
+                        > GALAXIES, BLACK HOLES, NEBULAE<br>
+                        > BEYOND OUR SOLAR SYSTEM<br>
+                        > THE UNIVERSE'S DARKEST SECRETS
+                    </p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-title">[03] SPACE MISSIONS</h3>
+                    <p class="service-text">
+                        > APOLLO, VOYAGER, MARS ROVERS<br>
+                        > HUMAN SPACE EXPLORATION<br>
+                        > BRUTAL JOURNEY TO THE STARS
+                    </p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-title">[04] QUIZ CHALLENGES</h3>
+                    <p class="service-text">
+                        > TEST YOUR COSMIC KNOWLEDGE<br>
+                        > FROM BASIC TO EXPERT LEVEL<br>
+                        > TRUTH HURTS, IGNORANCE DOESN'T
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="cta-content">
+            <h2 class="cta-title">
+                READY TO<br>
+                <span class="cta-highlight">EXPLORE</span><br>
+                THE COSMOS?
+            </h2>
+            <p class="cta-text">
+                > COMPLETE PLANETARY DATABASE<br>
+                > ALL SOLAR SYSTEM WORLDS DOCUMENTED
+            </p>
+            <div class="planets-database">
+                <div class="planets-grid">
+                    <div class="planet-card" data-planet="mercury">
+                        <div class="planet-image">
+                            <img src="Mercury-removebg-preview.png" height="250" width="250" alt="Mercury" />
+                        </div>
+                        <div class="planet-info">
+                            <h3>[MERCURY]</h3>
+                            <div class="planet-stats">
+                                <div class="stat-line">DISTANCE: 58M KM</div>
+                                <div class="stat-line">TEMP: -173°C TO 427°C</div>
+                                <div class="stat-line">1 Year: ≈ 88 Earth days</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="planet-card" data-planet="venus">
+                        <div class="planet-image">
+                            <img src="venus-removebg-preview.png" height="250" width="250" alt="Venus" />
+                        </div>
+                        <div class="planet-info">
+                            <h3>[VENUS]</h3>
+                            <div class="planet-stats">
+                                <div class="stat-line">DISTANCE: 108M KM</div>
+                                <div class="stat-line">TEMP: 462°C SURFACE</div>
+                                <div class="stat-line">1 Year: ≈ 225 Earth days</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="planet-card" data-planet="earth">
+                        <div class="planet-image">
+                            <img src="earth-removebg-preview.png" height="250" width="250" alt="Earth" />
+                        </div>
+                        <div class="planet-info">
+                            <h3>[EARTH]</h3>
+                            <div class="planet-stats">
+                                <div class="stat-line">DISTANCE: 150M KM</div>
+                                <div class="stat-line">TEMP: -89°C TO 58°C</div>
+                                <div class="stat-line">1 Year: 365.25 days</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="planet-card" data-planet="mars">
+                        <div class="planet-image">
+                            <img src="mars-removebg-preview.png" height="250" width="250" alt="Mars" />
+                        </div>
+                        <div class="planet-info">
+                            <h3>[MARS]</h3>
+                            <div class="planet-stats">
+                                <div class="stat-line">DISTANCE: 228M KM</div>
+                                <div class="stat-line">TEMP: -87°C TO -5°C</div>
+                                <div class="stat-line">1 Year: ≈ 687 Earth days</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="planet-card" data-planet="jupiter">
+                        <div class="planet-image">
+                            <img src="jupiter-removebg-preview.png" height="250" width="250" alt="Jupiter" />
+                        </div>
+                        <div class="planet-info">
+                            <h3>[JUPITER]</h3>
+                            <div class="planet-stats">
+                                <div class="stat-line">DISTANCE: 778M KM</div>
+                                <div class="stat-line">TEMP: -108°C AVERAGE</div>
+                                <div class="stat-line">1 Year: ~11.86 Earth years</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="planet-card" data-planet="saturn">
+                        <div class="planet-image">
+                            <img src="saturn-removebg-preview.png" height="250" width="250" alt="Saturn" />
+                        </div>
+                        <div class="planet-info">
+                            <h3>[SATURN]</h3>
+                            <div class="planet-stats">
+                                <div class="stat-line">DISTANCE: 1.4B KM</div>
+                                <div class="stat-line">TEMP: -139°C AVERAGE</div>
+                                <div class="stat-line">1 Year: ~29.45 Earth years</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="planet-card" data-planet="uranus">
+                        <div class="planet-image">
+                            <img src="uranus-removebg-preview.png" height="250" width="250" alt="Uranus" />
+                        </div>
+                        <div class="planet-info">
+                            <h3>[URANUS]</h3>
+                            <div class="planet-stats">
+                                <div class="stat-line">DISTANCE: 2.9B KM</div>
+                                <div class="stat-line">TEMP: -197°C AVERAGE</div>
+                                <div class="stat-line">1 Year: ~84 Earth years</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="planet-card" data-planet="neptune">
+                        <div class="planet-image">
+                            <img src="neptune-removebg-preview.png" height="250" width="250" alt="Neptune" />
+                        </div>
+                        <div class="planet-info">
+                            <h3>[NEPTUNE]</h3>
+                            <div class="planet-stats">
+                                <div class="stat-line">DISTANCE: 4.5B KM</div>
+                                <div class="stat-line">TEMP: -201°C AVERAGE</div>
+                                <div class="stat-line">1 Year: ~164.8 Earth years</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="planet-card" data-planet="pluto">
+                        <div class="planet-image">
+                            <img src="pluto-removebg-preview.png"  height="250" width="250" alt="Pluto" />
+                        </div>
+                        <div class="planet-info">
+                            <h3>[NEPTUNE]</h3>
+                            <div class="planet-stats">
+                                <div class="stat-line">DISTANCE: 4.5B KM</div>
+                                <div class="stat-line">TEMP: -201°C AVERAGE</div>
+                                <div class="stat-line">1 Year: ~248 Earth years</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <p class="warning-text">> WARNING: COMPLETE SOLAR SYSTEM DATABASE LOADED</p>
+        </div>
+    </section>
+
+
+
+    <script>
+        // Mission Control Panel
+        document.addEventListener('DOMContentLoaded', function() {
+            const missionBtns = document.querySelectorAll('.mission-btn');
+            const missionContents = document.querySelectorAll('.mission-content');
+            
+            missionBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const mission = this.dataset.mission;
+                    
+                    // Update active button
+                    missionBtns.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Update active content
+                    missionContents.forEach(content => {
+                        content.classList.remove('active');
+                    });
+                    document.getElementById(mission).classList.add('active');
+                });
+            });
+        });
+        
+        function trackISS() {
+            const btn = event.target;
+            const originalText = btn.textContent;
+            btn.textContent = '[CONNECTING TO NASA...]';
+            btn.disabled = true;
+            
+            // Simulate real-time data update
+            setTimeout(() => {
+                document.getElementById('issAltitude').textContent = (408 + Math.random() * 10).toFixed(1) + ' KM';
+                document.getElementById('issVelocity').textContent = (27600 + Math.random() * 100).toFixed(0) + ' KM/H';
+                btn.textContent = '[POSITION UPDATED]';
+                
+                setTimeout(() => {
+                    btn.textContent = originalText;
+                    btn.disabled = false;
+                }, 2000);
+            }, 1500);
+        }
+        
+        function getMarsWeather() {
+            const btn = event.target;
+            const originalText = btn.textContent;
+            btn.textContent = '[CONTACTING MARS...]';
+            btn.disabled = true;
+            
+            setTimeout(() => {
+                btn.textContent = '[DATA RECEIVED]';
+                console.log('[v0] Mars weather data simulated');
+                
+                setTimeout(() => {
+                    btn.textContent = originalText;
+                    btn.disabled = false;
+                }, 2000);
+            }, 2000);
+        }
+        
+        function getSpaceImage() {
+            const btn = event.target;
+            const placeholder = document.querySelector('.preview-placeholder');
+            const originalText = btn.textContent;
+            
+            btn.textContent = '[DOWNLOADING...]';
+            btn.disabled = true;
+            placeholder.textContent = '[RECEIVING TRANSMISSION...]';
+            
+            setTimeout(() => {
+                placeholder.textContent = '[NEBULA NGC-7635 - BUBBLE NEBULA]';
+                btn.textContent = '[IMAGE LOADED]';
+                
+                setTimeout(() => {
+                    btn.textContent = originalText;
+                    btn.disabled = false;
+                }, 2000);
+            }, 1800);
+        }
+
+        // Add some brutal interactions
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add click effects to service cards
+            const serviceCards = document.querySelectorAll('.service-card');
+            serviceCards.forEach(card => {
+                card.addEventListener('click', function() {
+                    this.style.transform = 'scale(0.98)';
+                    setTimeout(() => {
+                        this.style.transform = 'scale(1)';
+                    }, 100);
+                });
+            });
+
+            // Add brutal console message
+            console.log('%c> LUMINA SPACE KNOWLEDGE LOADED\\n> EXPLORE THE COSMOS AT YOUR OWN RISK\\n> NO ROUNDED CORNERS IN SPACE', 
+                'font-family: monospace; font-size: 16px; font-weight: bold; color: #000; background: #fff; padding: 10px;');
+        });
+
+        function scanAllPlanets() {
+            const btn = event.target;
+            const originalText = btn.textContent;
+            const planetCards = document.querySelectorAll('.planet-card');
+            
+            btn.textContent = '[SCANNING SOLAR SYSTEM...]';
+            btn.disabled = true;
+            
+            // Animate through each planet
+            planetCards.forEach((card, index) => {
+                setTimeout(() => {
+                    card.style.backgroundColor = '#000';
+                    card.style.color = '#fff';
+                    card.style.transform = 'scale(1.05)';
+                    
+                    setTimeout(() => {
+                        card.style.backgroundColor = '#fff';
+                        card.style.color = '#000';
+                        card.style.transform = 'scale(1)';
+                    }, 300);
+                }, index * 200);
+            });
+            
+            setTimeout(() => {
+                btn.textContent = '[SCAN COMPLETE - 8 WORLDS FOUND]';
+                
+                setTimeout(() => {
+                    btn.textContent = originalText;
+                    btn.disabled = false;
+                }, 2000);
+            }, planetCards.length * 200 + 500);
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const planetCards = document.querySelectorAll('.planet-card');
+            planetCards.forEach(card => {
+                card.addEventListener('click', function() {
+                    const planet = this.dataset.planet;
+                    console.log(`[v0] ${planet.toUpperCase()} selected for detailed analysis`);
+                    
+                    // Brief flash effect
+                    this.style.backgroundColor = '#000';
+                    this.style.color = '#fff';
+                    setTimeout(() => {
+                        this.style.backgroundColor = '#fff';
+                        this.style.color = '#000';
+                    }, 150);
+                });
+            });
+        });
+    </script>
+</body>
+</html>

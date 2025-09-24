@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[LUMINA] - SOLAR SYSTEM FACTS</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Courier New', monospace;
+            background-color: #000;
+            color: #fff;
+            line-height: 1.4;
+        }
+
+        /* Header */
+        .header {
+            padding: 24px;
+            border-bottom: 4px solid #fff;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 32px;
+            font-weight: bold;
+            letter-spacing: 0.1em;
+            margin-bottom: 16px;
+        }
+
+        .tagline {
+            font-size: 16px;
+            letter-spacing: 0.05em;
+            opacity: 0.8;
+        }
+
+        /* Navigation */
+        .nav {
+            padding: 20px 24px;
+            border-bottom: 4px solid #fff;
+            text-align: center;
+        }
+
+        .nav-link {
+            color: #fff;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+            letter-spacing: 0.05em;
+            padding: 8px 16px;
+           
+            margin: 0 8px;
+            display: inline-block;
+            transition: all 0.2s;
+        }
+
+        .nav-link:hover {
+            background-color: #fff;
+            color: #000;
+        }
+
+        /* Main Content */
+        .main-content {
+            padding: 40px 24px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 4px solid #fff;
+        }
+
+        .section-title {
+            font-size: 48px;
+            font-weight: bold;
+            margin-bottom: 16px;
+            letter-spacing: 0.1em;
+        }
+
+        .section-subtitle {
+            font-size: 18px;
+            opacity: 0.8;
+            letter-spacing: 0.05em;
+        }
+
+        /* Facts Grid */
+        .facts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .fact-card {
+            border: 2px solid #fff;
+            padding: 20px;
+            transition: all 0.2s;
+        }
+
+        .fact-card:hover {
+            border-color: #fff;
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+
+        .fact-number {
+            font-size: 14px;
+            font-weight: bold;
+            opacity: 0.6;
+            margin-bottom: 8px;
+            letter-spacing: 0.05em;
+        }
+
+        .fact-text {
+            font-size: 16px;
+            line-height: 1.5;
+            letter-spacing: 0.02em;
+        }
+
+        /* Footer */
+        .footer {
+            border-top: 4px solid #fff;
+            padding: 40px 24px;
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        .footer-text {
+            font-size: 14px;
+            opacity: 0.8;
+            letter-spacing: 0.05em;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .section-title {
+                font-size: 36px;
+            }
+            
+            .facts-grid {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+            
+            .nav-link {
+                display: block;
+                margin: 8px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+            <a href="index.html" style="color: #fff; text-decoration: none; font-size: 20px; font-weight: bold; letter-spacing: 0.1em;">[LUMINA]</a>
+            <div>
+                <a href="facts.html" class="nav-link">SPACE FACTS</a>
+                <a href="#" class="nav-link">QUIZ ZONE</a>
+                <a href="index.html" class="nav-link">EXPLORE</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="section-header">
+            <h1 class="section-title">SPACE MISSIONS</h1>
+            <p class="section-subtitle">> CLASSIFIED INTELLIGENCE ON OUR COSMIC NEIGHBORHOOD</p>
+        </div>
+
+        <div class="facts-grid">
+            <!-- Adding 50 solar system facts -->
+            <div class="fact-card">
+                <div class="fact-number">[FACT 001]</div>
+                <div class="fact-text">The Sun contains 99.86% of all the mass in our solar system.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 002]</div>
+                <div class="fact-text">Venus rotates backwards compared to most planets, with the Sun rising in the west.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 003]</div>
+                <div class="fact-text">A day on Mercury lasts 176 Earth days, longer than its year of 88 Earth days.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 004]</div>
+                <div class="fact-text">Jupiter's Great Red Spot is a storm larger than Earth that has raged for over 400 years.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 005]</div>
+                <div class="fact-text">Saturn's density is so low it would float in water if there was an ocean large enough.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 006]</div>
+                <div class="fact-text">Uranus rotates on its side, likely due to a massive collision in its past.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 007]</div>
+                <div class="fact-text">Neptune has winds reaching speeds of up to 2,100 km/h, the fastest in the solar system.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 008]</div>
+                <div class="fact-text">Mars has the largest volcano in the solar system, Olympus Mons, standing 21 km high.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 009]</div>
+                <div class="fact-text">Earth is the only planet not named after a Roman or Greek god.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 010]</div>
+                <div class="fact-text">The asteroid belt contains millions of rocky objects between Mars and Jupiter.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 011]</div>
+                <div class="fact-text">Pluto takes 248 Earth years to complete one orbit around the Sun.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 012]</div>
+                <div class="fact-text">Jupiter has at least 95 known moons, with four large ones discovered by Galileo.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 013]</div>
+                <div class="fact-text">Saturn's rings are made mostly of ice particles and rocky debris.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 014]</div>
+                <div class="fact-text">Venus has surface temperatures hot enough to melt lead at 462°C.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 015]</div>
+                <div class="fact-text">The Sun's core temperature reaches 15 million degrees Celsius.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 016]</div>
+                <div class="fact-text">Europa, Jupiter's moon, may have twice as much water as Earth's oceans beneath its ice.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 017]</div>
+                <div class="fact-text">Ceres is the largest object in the asteroid belt and is classified as a dwarf planet.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 018]</div>
+                <div class="fact-text">Mercury has no atmosphere, causing extreme temperature variations from 427°C to -173°C.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 019]</div>
+                <div class="fact-text">Titan, Saturn's largest moon, has lakes and rivers of liquid methane.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 020]</div>
+                <div class="fact-text">The Kuiper Belt extends from Neptune's orbit to about 50 AU from the Sun.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 021]</div>
+                <div class="fact-text">Mars has two small moons, Phobos and Deimos, which are likely captured asteroids.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 022]</div>
+                <div class="fact-text">The Sun loses about 4 million tons of mass every second through nuclear fusion.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 023]</div>
+                <div class="fact-text">Ganymede, Jupiter's largest moon, is bigger than Mercury and has its own magnetic field.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 024]</div>
+                <div class="fact-text">Venus has the most circular orbit of any planet, with an eccentricity of only 0.007.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 025]</div>
+                <div class="fact-text">The Oort Cloud, source of long-period comets, extends up to 100,000 AU from the Sun.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 026]</div>
+                <div class="fact-text">Enceladus, Saturn's moon, shoots geysers of water ice from its south pole.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 027]</div>
+                <div class="fact-text">Jupiter acts as a cosmic vacuum cleaner, protecting inner planets from asteroids and comets.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 028]</div>
+                <div class="fact-text">The solar wind travels at speeds of 400-800 km/s from the Sun's corona.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 029]</div>
+                <div class="fact-text">Io, Jupiter's moon, is the most volcanically active body in the solar system.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 030]</div>
+                <div class="fact-text">Mars' polar ice caps are made of both water ice and frozen carbon dioxide.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 031]</div>
+                <div class="fact-text">The Sun's magnetic field extends throughout the entire solar system via the solar wind.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 032]</div>
+                <div class="fact-text">Triton, Neptune's largest moon, orbits backwards and is likely a captured Kuiper Belt object.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 033]</div>
+                <div class="fact-text">Earth's moon is gradually moving away from Earth at a rate of 3.8 cm per year.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 034]</div>
+                <div class="fact-text">The largest canyon in the solar system is Valles Marineris on Mars, stretching 4,000 km.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 035]</div>
+                <div class="fact-text">Uranus has 27 known moons, all named after characters from Shakespeare and Alexander Pope.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 036]</div>
+                <div class="fact-text">The Sun completes one rotation every 25 days at its equator and 35 days at its poles.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 037]</div>
+                <div class="fact-text">Callisto, Jupiter's moon, is the most heavily cratered object in the solar system.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 038]</div>
+                <div class="fact-text">Venus has no moons or rings, making it one of only two planets without natural satellites.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 039]</div>
+                <div class="fact-text">The heliosphere, created by solar wind, extends about 120 AU from the Sun.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 040]</div>
+                <div class="fact-text">Phobos, Mars' largest moon, orbits so close it will crash into Mars in 50 million years.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 041]</div>
+                <div class="fact-text">Saturn's hexagonal storm at its north pole is larger than Earth and has persisted for decades.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 042]</div>
+                <div class="fact-text">The Sun's surface gravity is 28 times stronger than Earth's gravity.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 043]</div>
+                <div class="fact-text">Miranda, Uranus' moon, has the most extreme and varied terrain in the solar system.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 044]</div>
+                <div class="fact-text">Earth is the densest planet in the solar system with a density of 5.52 g/cm³.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 045]</div>
+                <div class="fact-text">Halley's Comet returns to the inner solar system every 75-76 years.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 046]</div>
+                <div class="fact-text">The largest known asteroid, Vesta, has a diameter of about 525 kilometers.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 047]</div>
+                <div class="fact-text">Neptune was the first planet discovered through mathematical prediction rather than observation.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 048]</div>
+                <div class="fact-text">The Sun's corona is 300 times hotter than its surface, reaching 2 million degrees Celsius.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 049]</div>
+                <div class="fact-text">Charon, Pluto's largest moon, is so large that Pluto and Charon orbit a common center of mass.</div>
+            </div>
+            
+            <div class="fact-card">
+                <div class="fact-number">[FACT 050]</div>
+                <div class="fact-text">The solar system formed 4.6 billion years ago from the collapse of a giant molecular cloud.</div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-text">
+            > SOLAR SYSTEM INTELLIGENCE ACCESSED - RETURN TO BASE FOR DEBRIEFING<br>
+            © 2024 [LUMINA] - SPACE KNOWLEDGE REVOLUTION
+        </div>
+    </footer>
+</body>
+</html>
